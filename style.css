@@ -1,0 +1,163 @@
+/* ============================================================================
+   COVER LETTER: Sagar Patel (Original CSS - Professional Formatting Only)
+   Strictly maintains original dimensions and spacing for A4 fit.
+============================================================================ */
+
+:root {
+    --primary: #1e3a8a;
+    --accent: #2563eb;
+    --text: #1f2937;
+    --glass-blue: rgba(37, 99, 235, 0.08);
+    --card-border: #e2e8f0;
+}
+
+* { 
+    box-sizing: border-box; 
+    -webkit-print-color-adjust: exact; 
+    margin: 0; 
+    padding: 0; 
+}
+
+body { 
+    font-family: 'Segoe UI', sans-serif; 
+    color: var(--text); 
+    line-height: 1.6; 
+    background: #f3f4f6; 
+}
+
+/* Strict A4 Page Setup */
+.letter-page { 
+    width: 210mm; 
+    height: 297mm; 
+    padding: 10mm 10mm; 
+    margin: 20px auto; 
+    background: white; 
+    display: flex; 
+    flex-direction: column;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Header Match Resume */
+.header-container { 
+    display: flex; 
+    align-items: center; 
+    justify-content: space-between; 
+    background: var(--glass-blue); 
+    padding: 18px 22px; 
+    border-radius: 12px; 
+    border: 1px solid rgba(37, 99, 235, 0.15); 
+    margin-bottom: 10px; 
+}
+
+.header-info h1 { 
+    margin: 0; 
+    font-size: 2.2rem; 
+    color: var(--primary); 
+    letter-spacing: 1px;
+}
+
+.tagline { 
+    font-weight: bold; 
+    color: var(--accent); 
+    font-size: 1.1rem; 
+}
+
+.contact-grid { 
+    font-size: 0.85rem; 
+    display: grid; 
+    grid-template-columns: 1fr 1.2fr; 
+    gap: 5px; 
+    margin-top: 8px; 
+}
+
+.qr-section { 
+    text-align: center; 
+    width: 140px; 
+}
+
+.qr-img { 
+    width: 120px; 
+    height: 120px; 
+    background: white; 
+    padding: 4px; 
+    border-radius: 8px; 
+    border: 1px solid #ddd; 
+}
+
+.qr-text { 
+    font-size: 0.6rem; 
+    font-weight: bold; 
+    margin-top: 5px; 
+    color: var(--primary); 
+}
+
+/* Content Styling */
+.date { 
+    font-weight: bold; 
+    margin-bottom: 10px; 
+}
+
+.recipient-info { 
+    margin-bottom: 10px; 
+    line-height: 1.4; 
+    color: var(--primary); 
+    font-weight: 500; 
+}
+
+.letter-body { 
+    text-align: justify; 
+    font-size: 1.05rem; 
+    color: #374151; 
+}
+
+.subject { 
+    font-weight: 800; 
+    text-decoration: underline;
+    text-align: center; 
+    margin-bottom: 10px; 
+    color: var(--primary); 
+}
+
+.paragraph { 
+    margin-bottom: 10px; 
+}
+
+.highlight-box { 
+    background: #f8fafc; 
+    border-left: 5px solid var(--accent); 
+    padding: 15px; 
+    margin: 10px 0; 
+    border-radius: 0 8px 8px 0;
+    font-size: 1rem; 
+    font-style: italic;
+    color: var(--primary);
+}
+
+.closing { 
+    margin-top: auto; 
+    padding-bottom: 30px;
+    text-align: right; 
+}
+
+.sign-img { 
+    width: 130px; 
+    height: auto; 
+    margin-bottom: -30px; 
+}
+
+.sender-name { 
+    font-weight: bold; 
+    font-size: 1.1rem; 
+    color: var(--primary); 
+}
+
+/* Print Optimization */
+@media print {
+    body { 
+        background: white; 
+    }
+    .letter-page { 
+        margin: 0; 
+        box-shadow: none; 
+    }
+}
