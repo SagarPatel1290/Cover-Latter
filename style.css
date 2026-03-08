@@ -151,6 +151,12 @@ body {
     color: var(--primary); 
 }
 
+.full-width-contact {
+    grid-column: span 2; 
+    white-space: nowrap; 
+    font-size: 0.8rem; 
+}
+
 /* Print Optimization */
 @media print {
     body { 
